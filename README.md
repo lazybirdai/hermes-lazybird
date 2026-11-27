@@ -9,7 +9,7 @@ hermes plugins install lazybird
 # or straight from GitHub: hermes plugins install lazybirdai/hermes-lazybird/lazybird
 ```
 
-Create an API key at [lazybird.app/platform](https://www.lazybird.app/platform) (free plan: 10,000 characters a month) and add it to `~/.hermes/.env`:
+Create an API key at [lazybird.app/platform](https://www.lazybird.app/platform) (free plan: 3,000 characters to start, no card) and add it to `~/.hermes/.env`:
 
 ```bash
 LAZYBIRD_API_KEY=your-key
